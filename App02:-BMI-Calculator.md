@@ -81,8 +81,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension: Add an extension that allows the user to go back to the app selection menu.
+2. Extension: Adding this add to a web or mobile app extension.
+3. Improvement: Improve the visual look of the overall app to be more appealing.
+4. Limitation: The app is limited to a console program and would be better suited on a webpage or mobile app.
+5. Limitation: The app is limited only to text and cannot display any relevant images such as the BMI chart.
