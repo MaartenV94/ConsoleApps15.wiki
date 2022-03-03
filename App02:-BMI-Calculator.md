@@ -38,8 +38,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
-![Metric BMI Units](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/app02%20metric%20screenshot.png)
-
 ## Outstanding Features (85%)
 11. A Mobile Phone App version of the calculator or
 12. Adding adjustments for BAME, and Children
@@ -61,6 +59,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ![BMI Calculator](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/app02%20imperial%20screenshot.png)    
 
+![Metric BMI Units](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/app02%20metric%20screenshot.png)
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
 
