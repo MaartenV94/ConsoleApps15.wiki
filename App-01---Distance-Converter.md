@@ -48,7 +48,7 @@ Only one of the the following features is required to achieve an outstanding app
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-[Screenshot](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20screenshot%201.jpg)
+[(https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20screenshot%201.jpg)]
 
 
 ### Screen Shot 2 
