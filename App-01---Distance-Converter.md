@@ -92,8 +92,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. This app is limited to being a console app which isn't the best way to access it and could be made into a web or mobile app.
-2. The user interface is very basic and is very linear, once finished with outputting a conversion you have to restart the app to get another conversion.
-3. A good extension would be adding a method that lets the user return back to the start of the application, instead of having to relaunch the app.
-4. The program is limited to being just text input and output.
-5. This application would be better suited to being online on a webpage instead of being exclusively used in the console.
+1. Limitation - This app is limited to being a console app which isn't the best way to access it and could be made into a web or mobile app.
+2. Improvement - The user interface is very basic and is very linear, once finished with outputting a conversion you have to restart the app to get another conversion.
+3. Improvement - good extension would be adding a method that lets the user return back to the start of the application, instead of having to relaunch the app.
+4. Limitation - The program is limited to being just text input and output.
+5. Extension - This application would be better suited to being online on a webpage instead of being exclusively used in the console.
