@@ -48,7 +48,7 @@ Only one of the the following features is required to achieve an outstanding app
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20screenshot%201.jpg)
+![]()
 
 
 ### Screen Shot 2 
@@ -56,7 +56,7 @@ Entering an invalid distance.
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 
-![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/Error%20message.png)
+![]()
 
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
