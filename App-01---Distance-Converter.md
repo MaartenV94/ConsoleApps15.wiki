@@ -86,9 +86,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Invalid number | Received an error message when entering letters instead of number (console helpers inputNumber methods not working as they should be.|
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Invalid number | Error message appears and asks user to try again |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error! Number must be higher than 0 | Error message appears and asks user to try again |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Number must be between 1 and 3 | Error message appears and asks user to try again |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
