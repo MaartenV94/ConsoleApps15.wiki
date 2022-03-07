@@ -79,6 +79,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 *This screen shot needs replacing by the students own unit testing*
 
+![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/distnace%20converter%20unit%20tests.png)
+
 ![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/unit%20test%201.png)
 
 ![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/unit%20test%202.png)
