@@ -79,6 +79,14 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 *This screen shot needs replacing by the students own unit testing*
 
+![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/unit%20test%201.png)
+
+![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/unit%20test%202.png)
+
+![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/unit%20test%203.png)
+
+![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/Unit%20test%20window.png)
+
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
