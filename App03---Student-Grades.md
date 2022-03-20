@@ -44,7 +44,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/Unit%20test%20screenshot%204.png)
 ![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/Unit%20test%20screenshot%205.png)
 
-*Unit testing not working properly, Visual studio either had missing NuGet packages or frameworks.*
+Unit testing not working properly, Visual studio either had missing NuGet packages or frameworks.
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
