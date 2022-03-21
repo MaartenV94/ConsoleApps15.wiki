@@ -28,6 +28,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ### UML: Class Diagram 
 *to be inserted by the student*
+![](https://github.com/MaartenV94/CO453---NEWConsoleApps/blob/master/ConsoleAppProject/Images/Student%20Grades%20class%20diagram%20not%20working.png)
 ## Testing
 
 ### Console Screen Shot
@@ -43,6 +44,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/Unit%20test%20screenshot%203.png)
 ![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/Unit%20test%20screenshot%204.png)
 ![](https://github.com/MaartenV94/ConsoleApps15/blob/master/ConsoleAppProject/Images/Unit%20test%20screenshot%205.png)
+![](https://github.com/MaartenV94/CO453---NEWConsoleApps/blob/master/ConsoleAppProject/Images/Failed%20Unit%20test%20-%20student%20grades.png)
 
 Unit testing not working properly, Visual studio either had missing NuGet packages or frameworks.
 
